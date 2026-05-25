@@ -1,0 +1,77 @@
+# web-intro-lab4
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang chủ - Mô phỏng Navigation nhiều trang</title>
+  <style>
+    /* CSS cơ bản để tạo giao diện thanh điều hướng (Nav bar) */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    
+    /* Định dạng thanh điều hướng */
+    nav {
+      background-color: #333;
+      padding: 10px 20px;
+    }
+    
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex; /* Xếp các mục menu nằm ngang */
+    }
+    
+    nav ul li {
+      margin-right: 20px;
+    }
+    
+    nav ul li a {
+      color: white;
+      text-decoration: none; /* Bỏ gạch chân mặc định của liên kết */
+      font-weight: bold;
+      padding: 5px 10px;
+      transition: background-color 0.3s;
+    }
+    
+    /* Hiệu ứng khi rê chuột vào menu */
+    nav ul li a:hover {
+      background-color: #575757;
+      border-radius: 4px;
+    }
+
+    /* Định dạng phần nội dung chính */
+    .container {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Trang chủ</a></li>
+      <li><a href="about.html">Giới thiệu</a></li>
+      <li><a href="contact.html">Liên hệ</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h2>Chào mừng bạn đến với Website giả định!</h2>
+    <p>
+      Đây là tệp <strong>index.html</strong> (Trang chủ). Thanh điều hướng ở phía trên chứa các liên kết giả định giúp kết nối các trang web đơn lẻ (Web page) lại với nhau để tạo thành một hệ thống website hoàn chỉnh.
+    </p>
+    <blockquote>
+      *Gợi ý nhỏ:* Khi bạn bấm vào "Giới thiệu" hoặc "Liên hệ", trình duyệt sẽ báo lỗi tệp không tìm thấy (404 Not Found) vì hiện tại chúng ta chưa tạo ra các tệp <code>about.html</code> hay <code>contact.html</code> trong cùng thư mục. Điều này hoàn toàn bình thường đối với một liên kết giả định!
+    </blockquote>
+  </div>
+
+  </body>
+</html>
